@@ -231,8 +231,7 @@ This project was developed as a collaborative team project.
   - Reetaja Mitra
   - Rajashree Talukdar
 
-- GitHub: https://github.com/Adrikaaa
-- LinkedIn: *(Add your LinkedIn profile here)*
+  
 
 ---
 
