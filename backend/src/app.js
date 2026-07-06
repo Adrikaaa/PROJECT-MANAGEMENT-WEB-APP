@@ -17,7 +17,7 @@ app.use(
       if (!origin) return callback(null, true);
       const allowedOrigins =
         process.env.CORS_ORIGIN?.split(",") ||
-        "https://project-management-lyart-ten-69.vercel.app/";
+        "https://project-management-lyart-ten-69.vercel.app";
       const isLocalhost =
         origin.startsWith("http://localhost:") ||
         origin.startsWith("http://127.0.0.1:");
