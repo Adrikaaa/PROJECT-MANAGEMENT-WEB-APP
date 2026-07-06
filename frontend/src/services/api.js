@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:3000/api/v1",
+  baseURL: "https://project-management-web-app-cpkp.onrender.com/api/v1",
   withCredentials: true,
 });
 
@@ -13,7 +13,7 @@ API.interceptors.request.use(
     }
     return config;
   },
-  (error) => Promise.reject(error)
+  (error) => Promise.reject(error),
 );
 
 API.interceptors.response.use(
@@ -27,7 +27,7 @@ API.interceptors.response.use(
         if (refreshToken) {
           const res = await axios.post(
             "http://localhost:3000/api/v1/auth/refresh-token",
-            { refreshToken }
+            { refreshToken },
           );
           const { accessToken, refreshToken: newRefreshToken } = res.data.data;
           localStorage.setItem("accessToken", accessToken);
@@ -43,7 +43,7 @@ API.interceptors.response.use(
       }
     }
     return Promise.reject(error);
-  }
+  },
 );
 
 export default API;
