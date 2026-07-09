@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://project-management-web-app-1-iimj.onrender.com/api/v1"",
+  baseURL: "https://project-management-web-app-1-iimj.onrender.com/api/v1",
   withCredentials: true,
 });
 
